@@ -1,0 +1,20 @@
+package me.dio.padroes.singleton;
+
+/**
+ * Singleton "preguiçoso" (lazy): a instância só é criada quando for pedida pela primeira vez.
+ */
+public class SingletonLazy {
+
+    private static SingletonLazy instancia;
+
+    private SingletonLazy() {
+        super();
+    }
+
+    public static SingletonLazy getInstancia() {
+        if (instancia == null) {
+            instancia = new SingletonLazy();
+        }
+        return instancia;
+    }
+}
